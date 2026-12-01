@@ -1,12 +1,3 @@
-# Nand2Tetris Hardware & Hack Assembler
-
-**Author:** Chirag Chanchal (`chiragchanchal`)  
-**Repository:** `https://github.com/chiragchanchal/nand2tetris`
-
-> **Author Remarks & Notice:**  
-> All HDL implementations, assembly programs, and assembler source code in this repository are authored by **Chirag Chanchal**. All rights reserved. Do not copy, redistribute, or submit this work without explicit written permission from the author.
-
----
 
 ## Repository Structure
 
